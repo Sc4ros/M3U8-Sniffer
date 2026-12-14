@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>M3U8 Sniffer</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <div class="top">
+      <img src="icons/icon48.png" class="logo" alt="">
+      <div class="brand">M3U8 Sniffer</div>
+      <span class="spacer"></span>
+      <span id="pill" class="pill hidden"></span>
+    </div>
+    <nav class="tabs">
+      <button class="tab" data-tab="relay">📡 Relais</button>
+      <button class="tab" data-tab="links">🔗 Liens <span id="count" class="count hidden"></span></button>
+      <button class="tab tab-icon" data-tab="settings" title="Réglages">⚙️</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="tab-relay" class="pane"></section>
+
+    <section id="tab-links" class="pane">
+      <div class="toolbar">
+        <span id="linksSummary" class="muted"></span>
+        <span class="spacer"></span>
+        <button id="copyAll" class="ghost" title="Copie tous les liens vidéo de la page">Tout copier</button>
+        <button id="clear" class="ghost" title="Vide la liste de cet onglet">Vider</button>
+      </div>
+      <div id="list"></div>
+    </section>
+
+    <section id="tab-settings" class="pane">
+      <div class="card">
+        <h3>Relais vers Stream Relay</h3>
+        <p class="muted">Le programme relais doit tourner sur ce PC (fichier <b>relais-pc\Lancer le relais.bat</b>).</p>
+        <button id="openStatus" class="secondary">Ouvrir la page d'état du relais ↗</button>
+      </div>
+      <div class="card">
+        <h3>Commandes de téléchargement</h3>
+        <p class="muted">Pour les boutons yt-dlp, ffmpeg et N_m3u8DL-RE (onglet Liens → Plus).</p>
+        <label class="field">Format
+          <select id="shell">
+            <option value="ps">Windows (PowerShell)</option>
+            <option value="bash">Mac / Linux (Bash)</option>
+          </select>
+        </label>
+        <label class="check"><input type="checkbox" id="cookies"> Ajouter ma connexion au site (cookies)
+          <span class="muted small">Utile pour les vidéos réservées aux comptes. Ne partage pas ces commandes.</span>
+        </label>
+      </div>
+      <div class="card">
+        <h3>Liste des liens</h3>
+        <button id="export" class="secondary">Exporter la liste (.txt)</button>
+      </div>
+      <p class="muted small center" id="version"></p>
+    </section>
+  </main>
+
+  <div id="toast"></div>
+  <script src="popup.js"></script>
+</body>
+</html>

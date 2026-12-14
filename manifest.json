@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "M3U8 Sniffer",
+  "version": "1.2.0",
+  "description": "Détecte tous les liens M3U8 (HLS) d'une page : réseau, fetch/XHR, API JSON, blobs, code source, iframes. Génère les commandes yt-dlp / ffmpeg / N_m3u8DL-RE avec les bons headers.",
+  "permissions": ["webRequest", "webNavigation", "storage", "tabs", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "background.js" },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "M3U8 Sniffer",
+    "default_icon": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" }
+  },
+  "icons": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "all_frames": true,
+      "match_about_blank": true,
+      "match_origin_as_fallback": true
+    },
+    {
+      "matches": ["<all_urls>"],
+      "js": ["inject.js"],
+      "run_at": "document_start",
+      "all_frames": true,
+      "match_about_blank": true,
+      "match_origin_as_fallback": true,
+      "world": "MAIN"
+    }
+  ]
+}
