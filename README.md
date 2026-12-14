@@ -6,6 +6,9 @@ Extension pour Chrome et Brave qui :
 2. **relaie la vidéo d'un onglet vers Stream Relay** (ou VLC, ou n'importe quel lecteur IPTV) quand le lien ne marche que dans le navigateur : ton PC lit la vidéo et la redistribue sur ton réseau.
 
 > Version actuelle : **1.2.0**
+>
+> ### [⬇ Télécharger M3U8-Sniffer.zip](https://github.com/Sc4ros/M3U8-Sniffer/releases/latest/download/M3U8-Sniffer.zip)
+> Toutes les versions : [Releases](https://github.com/Sc4ros/M3U8-Sniffer/releases)
 
 ---
 
@@ -40,15 +43,15 @@ Extension pour Chrome et Brave qui :
 
 ### 1. L'extension
 
-1. Télécharge ce dépôt (bouton **Code** → **Download ZIP**) et décompresse-le, ou clone-le.
+1. Télécharge **[M3U8-Sniffer.zip](https://github.com/Sc4ros/M3U8-Sniffer/releases/latest/download/M3U8-Sniffer.zip)** (dernière version) et décompresse-le (clic droit → **Extraire tout**). Range le dossier à un endroit où il restera : l'extension tourne depuis ce dossier.
 2. Ouvre `chrome://extensions` (ou `brave://extensions` sur Brave).
 3. Active le **Mode développeur** (en haut à droite).
-4. Clique sur **Charger l'extension non empaquetée** et choisis le dossier du dépôt (celui qui contient `manifest.json`).
+4. Clique sur **Charger l'extension non empaquetée** et choisis le dossier **M3U8-Sniffer** (celui qui contient `manifest.json`).
 5. Épingle l'icône violette dans la barre d'outils pour l'avoir sous la main.
 
 Les onglets déjà ouverts sont pris en charge automatiquement, mais un F5 ne fait pas de mal.
 
-**Mise à jour :** remplace les fichiers, clique sur la flèche ↻ de l'extension dans `chrome://extensions`, puis recharge les pages vidéo.
+**Mise à jour :** télécharge le nouveau ZIP, remplace les fichiers du dossier par les nouveaux, clique sur la flèche ↻ de l'extension dans `chrome://extensions`, puis recharge les pages vidéo.
 
 ### 2. Le programme relais (seulement pour le relais)
 
