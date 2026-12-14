@@ -22,6 +22,7 @@ Extension pour Chrome et Brave qui :
 - [Limites](#limites)
 - [Sécurité et vie privée](#sécurité-et-vie-privée)
 - [Organisation des fichiers](#organisation-des-fichiers)
+- [Licence](#licence)
 
 ---
 
@@ -324,3 +325,9 @@ Utilise cet outil pour des contenus auxquels tu as légitimement accès, dans le
 | `tabs` | Savoir quel onglet est affiché, recharger un onglet |
 | `scripting` | Prendre en charge les onglets déjà ouverts à l'installation |
 | `<all_urls>` | Les vidéos peuvent venir de n'importe quel site |
+
+---
+
+## Licence
+
+[MIT](LICENSE) : tu peux utiliser, copier, modifier et redistribuer ce code librement, à condition de garder la mention de licence. Le logiciel est fourni tel quel, sans garantie.
